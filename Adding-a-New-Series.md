@@ -1,0 +1,35 @@
+Poketo pulls data from [sites across the web](https://github.com/poketo/poketo/blob/master/README.md#supported-sites). To track a series you need to point it at not only a series, but also a site you want to follow. In the future this may be made easier, but for now Poketo asks that you enter the URL yourself.
+
+### Instructions
+
+First, find a series you want to follow. For this example, let's say we're interested in [_Senryu Girl_](http://merakiscans.com/senryu-girl/).
+
+Since we know from /r/manga that [Meraki Scans](http://merakiscans.com/) does the scanlations, we hop over to Meraki's site. We look around for the chapter index, a page with a listing of all the chapters.
+
+<p>
+<img src="https://poketo-assets.s3.amazonaws.com/screenshots/demo-senryu-girl.png" alt="Senryu Girl on Meraki Scans" width="500" />
+</p>
+
+Copy-and-paste that URL of that page (http://merakiscans.com/senryu-girl/) into Poketo and you should be good to go!
+
+<p>
+<img src="https://poketo-assets.s3.amazonaws.com/screenshots/demo-add-to-poketo.png" alt="Adding it to Poketo" width="500" />
+</p>
+
+### Picking a site
+
+Since you're adding the URL, you get to choose which site to read from. I recommend finding scanlation groups and following series from their sites directly.
+
+Here's some examples:
+
+| Series and Site | URL |
+| --------------- | --- |
+| Senryu Girl from Meraki Scans | http://merakiscans.com/senryu-girl/ |
+| Senryu Girl from Mangadex | https://mangadex.org/manga/22482/senryuu-shoujo |
+| Senryu Girl from Mangakakalot | http://mangakakalot.com/manga/senryuu_shoujo |
+| Mousou Telepathy from Helvetica Scans | https://helveticascans.com/r/series/mousou-telepathy |
+| Mousou Telepathy from MangaHere | http://www.mangahere.cc/manga/mousou_telepathy/ |
+
+Keep in mind, some sites update quickly and others not so quickly. For example, scanlators often post new chapters on their sites first and aggregators update a couple days later. Often, there's also a difference in quality from site to site.
+
+If you have any trouble, give us a ping at hello@poketo.app and we're happy to help you out (:
