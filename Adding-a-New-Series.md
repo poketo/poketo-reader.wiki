@@ -13,7 +13,7 @@ Since we know from /r/manga that [Meraki Scans](http://merakiscans.com/) does th
 Copy-and-paste that URL of that page (http://merakiscans.com/senryu-girl/) into Poketo and you should be good to go!
 
 <p>
-<img src="https://poketo-assets.s3.amazonaws.com/screenshots/demo-add-to-poketo.png" alt="Adding it to Poketo" width="500" />
+<img src="https://poketo-assets.s3.amazonaws.com/screenshots/demo-add-to-poketo.png" alt="Adding it to Poketo" width="300" />
 </p>
 
 ### Picking a site
@@ -29,6 +29,8 @@ Here's some examples:
 | Senryu Girl from Mangakakalot | http://mangakakalot.com/manga/senryuu_shoujo |
 | Mousou Telepathy from Helvetica Scans | https://helveticascans.com/r/series/mousou-telepathy |
 | Mousou Telepathy from MangaHere | http://www.mangahere.cc/manga/mousou_telepathy/ |
+
+If you're not sure which site has a series, [Mangadex](https://mangadex.org) is a great place to start.
 
 Keep in mind, some sites update quickly and others not so quickly. For example, scanlators often post new chapters on their sites first and aggregators update a couple days later. Often, there's also a difference in quality from site to site.
 
