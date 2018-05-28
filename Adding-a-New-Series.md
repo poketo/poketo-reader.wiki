@@ -1,10 +1,10 @@
-Poketo pulls data from [sites across the web](https://github.com/poketo/poketo/blob/master/README.md#supported-sites). To track a series you need to point it at not only a series, but also a site you want to follow. In the future this may be made easier, but for now Poketo asks that you enter the URL yourself.
+Poketo pulls series from [sites across the web](https://github.com/poketo/poketo/blob/master/README.md#supported-sites). To track a series you need to point it at not only a series, but also a site you want to follow. In the future this may be easier, but for now Poketo asks that you enter the URL of the series yourself.
 
 ### Instructions
 
-First, find a series you want to follow. For this example, let's say we're interested in [_Senryu Girl_](http://merakiscans.com/senryu-girl/).
+First, find a series you want to follow. For this example, let's say we're interested in [_Senryu Girl_](http://merakiscans.com/senryu-girl/) (a great fluffy series btw).
 
-Since we know from /r/manga that [Meraki Scans](http://merakiscans.com/) does the scanlations, we hop over to Meraki's site. We look around for the chapter index, a page with a listing of all the chapters.
+Since we know from /r/manga that [Meraki Scans](http://merakiscans.com/) does the scanlations, we hop over to Meraki's site. We look around for the _chapter index_, a page with a listing of all the chapters.
 
 <p>
 <img src="https://poketo-assets.s3.amazonaws.com/screenshots/demo-senryu-girl.png" alt="Senryu Girl on Meraki Scans" width="500" />
@@ -13,7 +13,7 @@ Since we know from /r/manga that [Meraki Scans](http://merakiscans.com/) does th
 Copy-and-paste that URL of that page (http://merakiscans.com/senryu-girl/) into Poketo and you should be good to go!
 
 <p>
-<img src="https://poketo-assets.s3.amazonaws.com/screenshots/demo-add-to-poketo.png" alt="Adding it to Poketo" width="300" />
+<img src="https://poketo-assets.s3.amazonaws.com/screenshots/demo-add-to-poketo.gif" alt="Adding it to Poketo" width="400" />
 </p>
 
 ### Picking a site
