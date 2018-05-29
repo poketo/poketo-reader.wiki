@@ -2,7 +2,9 @@ Poketo pulls series from [sites across the web](https://github.com/poketo/poketo
 
 ### Instructions
 
-First, find a series you want to follow. For this example, let's say we're interested in [_Senryu Girl_](http://merakiscans.com/senryu-girl/) (a great fluffy series btw).
+First, find a series you want to follow.
+
+For this example, let's say we're interested in [_Senryu Girl_](http://merakiscans.com/senryu-girl/) (a wonderfully fluffy series btw).
 
 Since we know from /r/manga that [Meraki Scans](http://merakiscans.com/) does the scanlations, we hop over to Meraki's site. We look around for the _chapter index_, a page with a listing of all the chapters.
 
