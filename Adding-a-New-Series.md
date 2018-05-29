@@ -34,6 +34,6 @@ Here's some examples:
 
 If you're not sure which site has a series, [Mangadex](https://mangadex.org) is a great place to start.
 
-Keep in mind, some sites update quickly and others not so quickly. For example, scanlators often post new chapters on their sites first and aggregators update a couple days later. Often, there's also a difference in quality from site to site.
+Keep in mind, some sites update quickly and others not so quickly. For example, scanlators often post new chapters on their sites first and aggregators update a couple days later. There's also often a difference in image quality from site to site.
 
 If you have any trouble, give us a ping at hello@poketo.app and we're happy to help you out (:
