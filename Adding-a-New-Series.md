@@ -16,7 +16,7 @@ This is the page we'll use to follow from. Copy-and-paste the URL `http://meraki
 <img src="https://poketo-assets.s3.amazonaws.com/screenshots/demo-add-to-poketo.gif" alt="Adding it to Poketo" width="350" />
 </p>
 
-That's it! Poketo will notify you when there's new chapters to read.
+That's it! You're now following that series, and Poketo will indicate when there's new chapters to read.
 
 ### Picking a site
 
