@@ -13,7 +13,7 @@ Let's say we're interested in [_Senryu Girl_](http://merakiscans.com/senryu-girl
 This is the page we'll use to follow from. Copy-and-paste the URL `http://merakiscans.com/senryu-girl/` into Poketo.
 
 <p>
-<img src="https://poketo-assets.s3.amazonaws.com/screenshots/demo-add-to-poketo.gif" alt="Adding it to Poketo" width="350" />
+<img src="https://poketo-assets.s3.amazonaws.com/screenshots/demo-add-to-poketo.gif" alt="Adding it to Poketo" width="500" />
 </p>
 
 That's it! You're now following that series, and Poketo will indicate when there's new chapters to read.
