@@ -32,7 +32,7 @@ With the code copied, we'll now paste it into the bookmark we made before.
 
 1. ...
 
-<img src="https://user-images.githubusercontent.com/303731/48658832-ddf56200-ea8b-11e8-9cae-9140bad9f4ce.png" alt="Updating the bookmark" width="700" />
+<img src="https://user-images.githubusercontent.com/303731/48658897-96bba100-ea8c-11e8-8159-d13f7be4ed2d.png" alt="Updating the bookmark" width="700" />
 
 
 ### All done!
