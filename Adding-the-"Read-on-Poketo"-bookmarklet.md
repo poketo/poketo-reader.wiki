@@ -8,7 +8,7 @@ _This guide is also lacking details about Android. If you have an Android phone 
 
 Head over to [poketo.app](https://poketo.app) and bookmark the page. **On iOS**, tap the share icon and then press Add Bookmark. **On Android**, …
 
-<img src="https://user-images.githubusercontent.com/303731/48658831-dd5ccb80-ea8b-11e8-841a-61c6e7994bbd.png" alt="Adding a bookmark" width="600" />
+<img src="https://user-images.githubusercontent.com/303731/48658831-dd5ccb80-ea8b-11e8-841a-61c6e7994bbd.png" alt="Adding a bookmark" width="700" />
 
 ### Step 2: Copy the bookmarklet code
 
@@ -32,7 +32,7 @@ With the code copied, we'll now paste it into the bookmark we made before.
 
 1. ...
 
-<img src="https://user-images.githubusercontent.com/303731/48658832-ddf56200-ea8b-11e8-9cae-9140bad9f4ce.png" alt="Updating the bookmark" width="600" />
+<img src="https://user-images.githubusercontent.com/303731/48658832-ddf56200-ea8b-11e8-9cae-9140bad9f4ce.png" alt="Updating the bookmark" width="700" />
 
 
 ### All done!
