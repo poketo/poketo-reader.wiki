@@ -4,6 +4,8 @@ You can use Poketo on across the web through the use of a _bookmarklet_, a speci
 
 _Sorry in advance for the difficulty of this process. Mobile devices do not make it easy to add bookmarklets._
 
+_This guide is also lacking details about Android. If you have an Android phone and can contribute screenshots and instructions, it'd be greatly appreciated!_
+
 ### Step 1: Bookmark Poketo
 
 Head over to [poketo.app](https://poketo.app) and bookmark the page. **On iOS**, tap the share icon and then press Add Bookmark. **On Android**, …
