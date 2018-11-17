@@ -6,7 +6,7 @@ _Sorry in advance for the difficulty of this process. Mobile devices do not make
 
 ### Step 1: Bookmark Poketo
 
-Head over to [poketo.app](https://poketo.app) and bookmark the page. **On iOS**, tap the share icon and then press Save to Bookmarks. **On Android**, …
+Head over to [poketo.app](https://poketo.app) and bookmark the page. **On iOS**, tap the share icon and then press Add Bookmark. **On Android**, …
 
 <img src="https://user-images.githubusercontent.com/303731/48658831-dd5ccb80-ea8b-11e8-841a-61c6e7994bbd.png" alt="Adding a bookmark" width="600" />
 
