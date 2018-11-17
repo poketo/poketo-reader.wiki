@@ -1,6 +1,4 @@
-# Adding the "Read on Poketo" bookmarklet
-
-You can use Poketo on across the web through the use of a _bookmarklet_, a special kind of bookmark for running code. The Poketo bookmarklet will, on [supported sites](https://github.com/poketo/poketo#supported-sites), open the series or chapter in the cleaner, simpler Poketo reader.
+You can use Poketo across the web through the use of a _bookmarklet_, a special kind of bookmark which runs code. The Poketo bookmarklet will, on [supported sites](https://github.com/poketo/poketo#supported-sites), open the series or chapter in the cleaner, simpler Poketo reader.
 
 _Sorry in advance for the difficulty of this process. Mobile devices do not make it easy to add bookmarklets._
 
