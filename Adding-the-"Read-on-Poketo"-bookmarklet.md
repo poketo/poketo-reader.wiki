@@ -39,8 +39,6 @@ With the code copied, we'll now paste it into the bookmark we made before.
 
 ### All done!
 
-The bookmarklet is ready to use.
-
-Try it out by going to [this series](http://merakiscans.com/senryu-girl/5) and tapping the bookmarklet. It will redirect you to read the series on Poketo.
+The bookmarklet is ready to use! Try it out by going to [this series](http://merakiscans.com/senryu-girl/5) and tapping the bookmarklet. It will redirect you to read the series on Poketo.
 
 As soon as this can be made simpler, it will be. Thanks for your patience, and thanks for using Poketo!
