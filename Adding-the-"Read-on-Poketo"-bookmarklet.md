@@ -1,5 +1,9 @@
 You can use Poketo across the web through the use of a _bookmarklet_, a special kind of bookmark which runs code. The Poketo bookmarklet will, on [supported sites](https://github.com/poketo/poketo#supported-sites), open the series or chapter in the cleaner, simpler Poketo reader.
 
+**For desktop users**, go to [the about page](https://poketo.app/about) and drag the bookmarklet link to your bookmarks bar. Done.
+
+**For mobile users**, it's more complicated. Read on for details.
+
 _Sorry in advance for the difficulty of this process. Mobile devices do not make it easy to add bookmarklets._
 
 _This guide is also lacking details about Android. If you have an Android phone and can contribute screenshots and instructions, it'd be greatly appreciated!_
